@@ -1,0 +1,25 @@
+{
+  "name": "北森测评刷题",
+  "short_name": "北森刷题",
+  "description": "北森测评题库刷题：言语理解、资料分析、图形推理",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e8f0ea",
+  "theme_color": "#0f3d2e",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
