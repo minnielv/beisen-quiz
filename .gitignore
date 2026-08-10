@@ -1,0 +1,8 @@
+node_modules
+dist
+.DS_Store
+*.log
+_pdf_sample*.txt
+_preview
+*.tsbuildinfo
+.vercel
